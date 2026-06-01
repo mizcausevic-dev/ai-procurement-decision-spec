@@ -62,3 +62,9 @@ jobs:
           }
           console.log(`\nAll ${examples.length} example(s) valid against local schema.`);
           EOF
+
+# Least-privilege: read-only test/CI runs. GITHUB_TOKEN gets no write to
+# anything. The publish/release flows (where they exist) carry their own
+# scoped permissions per-workflow.
+permissions:
+  contents: read
