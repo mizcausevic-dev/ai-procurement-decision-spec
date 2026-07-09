@@ -20,6 +20,12 @@
       "type": "string",
       "enum": ["0.1", "0.2", "0.3"]
     },
+    "disclaimer": {
+      "$comment": "Recommended. State this is a governance artifact and not legal advice.",
+      "description": "Optional, recommended. A human-readable statement that this Decision Card is a governance artifact recording a procurement review, not legal advice or a regulatory approval.",
+      "type": "string",
+      "minLength": 20
+    },
     "decision_id": {
       "description": "Stable, buyer-issued identifier. Conventionally DEC-<year>-<seq> but any string unique to the buyer is valid.",
       "type": "string",
